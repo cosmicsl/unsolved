@@ -166,6 +166,9 @@ button:focus-visible, input:focus-visible { outline: 3px solid #4d86ff; outline-
 .pick.t5 .tier { color: #fff; text-shadow: 0 1px 2px #300; background: linear-gradient(90deg, #ff2bd6, #7a32cc, #1c5fd4, #23854a, #d6930f, #ff2bd6); background-size: 200% 100%; animation: holot 1.2s linear infinite; }
 .pick.t5 .to b { color: #46005c; background: rgb(255 255 255 / 0.72); }
 .pick.t5 .from { color: #5a2a6e; }
+.pick.t6 { box-shadow: 0 0 0 4px #fff3c4, 0 0 0 9px #d6a100, 0 0 70px 22px rgb(255 213 74 / 0.8), var(--lift); background: var(--grain), radial-gradient(circle at 50% 30%, #fff, #ffe9a0 55%, #f3c545); }
+.pick.t6 .tier { color: #ffe9a0; background: #1d1503; }
+.pick.t6 .to b { color: #4a3000; background: rgb(255 255 255 / 0.75); }
 @keyframes holo { to { background-position: 0 0, -300% 0; } }
 @keyframes holot { to { background-position: -200% 0; } }
 @keyframes pulse5 { 50% { scale: 1.04; translate: 0 -5px; } }
@@ -5723,7 +5726,7 @@ function populate(s, rng) {
   }
 }
 
-const BITE = { eraser: 0.75, stamp: 1, dele: 1.1, shredder: 0.95, editor: 1.3, claude: 0.7 };
+const BITE = { eraser: 0.75, stamp: 1, dele: 1.7, shredder: 1.5, editor: 1.3, claude: 0.7 };
 const BOSS_AT = { 4: ['eraser', 'stamp'], 8: ['dele', 'shredder'], 12: ['editor'] };
 
 function hangDoors(s, rng) {
@@ -19503,7 +19506,7 @@ FOES.serpbit = {
 };
 
 BOSSES.dele = {
-  name: 'infinity', glyph: '∞', solves: 'x → ∞', hp: 3600, theme: 'dele', r: 30, fly: true, mask: BIT.block, touch: 9, voice: 'brass', drag: 0, hard: true, fixed: true, density: 0.002,
+  name: 'infinity', glyph: '∞', solves: 'x → ∞', hp: 6500, limit: 0.0045, theme: 'dele', r: 30, fly: true, mask: BIT.block, touch: 9, voice: 'brass', drag: 0, hard: true, fixed: true, density: 0.002,
 
   enter(s) {
     const at = s.lair || { x: s.w / 2, y: s.h / 2, k: 170 }, pts = serpSpline(SERP_SIGN, at.x, at.y, at.k, at.k), z = pts.length - 1;
@@ -20453,7 +20456,7 @@ function mawFall(u, dt) {
 }
 
 BOSSES.shredder = {
-  name: 'the adding machine', glyph: '+', solves: 'x = 0.00', hp: 3600, theme: 'shredder', r: 48, fly: true, mask: 0, touch: 0, voice: 'brass', drag: 0, hard: true, fixed: true,
+  name: 'the adding machine', glyph: '+', solves: 'x = 0.00', hp: 6500, limit: 0.0045, theme: 'shredder', r: 48, fly: true, mask: 0, touch: 0, voice: 'brass', drag: 0, hard: true, fixed: true,
 
   enter(s) {
     const x = -330, f = spawnFoe('shredder', x, s.floor - 260, { awake: true }), tall = s.h + 2600;
@@ -21986,12 +21989,13 @@ THEMES.answers = {
 };
 
 const TIERS = [
-  { id: 'common', name: 'Common', color: '#6b7280', odds: [46, 12] },
-  { id: 'uncommon', name: 'Uncommon', color: '#23854a', odds: [30, 22] },
-  { id: 'rare', name: 'Rare', color: '#1c5fd4', odds: [15, 30] },
-  { id: 'epic', name: 'Epic', color: '#7a32cc', odds: [6.5, 23] },
-  { id: 'legendary', name: 'Legendary', color: '#d6930f', odds: [2.5, 13] },
-  { id: 'mythic', name: 'Mythic', color: '#e0189c', odds: [2, 7] }
+  { id: 'common', name: 'Common', color: '#6b7280', odds: [46.5, 46.5] },
+  { id: 'uncommon', name: 'Uncommon', color: '#23854a', odds: [28, 28] },
+  { id: 'rare', name: 'Rare', color: '#1c5fd4', odds: [12, 12] },
+  { id: 'epic', name: 'Epic', color: '#7a32cc', odds: [6, 6] },
+  { id: 'legendary', name: 'Legendary', color: '#d6930f', odds: [5, 5] },
+  { id: 'mythic', name: 'Mythic', color: '#e0189c', odds: [2, 2] },
+  { id: 'godly', name: 'Godly', color: '#b8860b', odds: [0.5, 0.5] }
 ];
 const law = (id, tier, name, from, to, text, apply, o) => { ERRATA[id] = { tier, name, from, to, text, apply, ...o }; };
 
@@ -23678,6 +23682,39 @@ law('mklein', 5, 'Klein Bottle', 'in ≠ out', 'in [= out]', 'You do 50% more da
   });
 }, { max: 1 });
 
+law('geuler', 6, 'Euler\'s Identity', 'e^iπ^', 'e^iπ^ [+ 1 = 0]', 'You deal double damage and fire two extra shots.', m => {
+  m.dmg *= 2;
+  m.count += 2;
+  mythWake();
+}, { max: 1 });
+
+law('galeph', 6, 'Aleph Null', 'n', '[ℵ₀]', 'You heal 4% of your health every second and take half damage.', m => {
+  m.armor *= 0.5;
+  mythWake();
+  on('step', dt => {
+    const p = G.p;
+    if (!p.dead) p.hp = Math.min(p.max, p.hp + p.max * 0.04 * dt);
+  });
+}, { max: 1 });
+
+law('gaxiom', 6, 'Axiom of Choice', 'f(x)', 'f(x) [= 0]', 'Every 5 seconds, every enemy is struck for a third of its health.', () => {
+  let wait = 1;
+  mythWake();
+  on('step', dt => {
+    if ((wait -= dt) > 0) return;
+    const list = preyIn(0);
+    if (!list.length) return;
+    wait = 5;
+    for (const f of list) {
+      ringAt(f.b.x, f.b.y, 130, '#ffd54a', 0.5);
+      harm(f, f.max * 0.33 + 60);
+    }
+    say(G.p.b.x, G.p.b.y - 118, 'Q.E.D.', '#ffd54a', 56);
+    cam.jolt(0.6);
+    sfx('mythic', 1.3);
+  });
+}, { max: 1 });
+
 const $ = sel => document.querySelector(sel);
 const hudEl = $('#hud'), veil = $('#veil');
 const esc = t => String(t).replace(/[&<>"]/g, q => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[q]);
@@ -23822,7 +23859,7 @@ function rollErrata(n, least = 0) {
 
 function rollOffer(kind, extra = 0) {
   const n = G.mods.choices + extra;
-  if (kind === 'errata') return rollErrata(n, G.sheet?.boss ? 4 : extra > 0 ? 3 : 0);
+  if (kind === 'errata') return rollErrata(n, G.sheet?.boss ? 3 : extra > 0 ? 2 : 0);
   const all = kind === 'gun' ? GUNS : FIELDS, mine = kind === 'gun' ? G.guns.map(g => g.id) : [G.p.field?.id];
   const fresh = G.rng.shuffle(Object.keys(all).filter(id => !mine.includes(id)));
   const again = kind === 'gun' ? G.rng.shuffle(mine) : [];
