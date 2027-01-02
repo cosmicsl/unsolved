@@ -166,9 +166,25 @@ button:focus-visible, input:focus-visible { outline: 3px solid #4d86ff; outline-
 .pick.t5 .tier { color: #fff; text-shadow: 0 1px 2px #300; background: linear-gradient(90deg, #ff2bd6, #7a32cc, #1c5fd4, #23854a, #d6930f, #ff2bd6); background-size: 200% 100%; animation: holot 1.2s linear infinite; }
 .pick.t5 .to b { color: #46005c; background: rgb(255 255 255 / 0.72); }
 .pick.t5 .from { color: #5a2a6e; }
-.pick.t6 { box-shadow: 0 0 0 4px #fff3c4, 0 0 0 9px #d6a100, 0 0 70px 22px rgb(255 213 74 / 0.8), var(--lift); background: var(--grain), radial-gradient(circle at 50% 30%, #fff, #ffe9a0 55%, #f3c545); }
-.pick.t6 .tier { color: #ffe9a0; background: #1d1503; }
-.pick.t6 .to b { color: #4a3000; background: rgb(255 255 255 / 0.75); }
+.pick.t6 { rotate: 0deg; align-items: center; text-align: center; color: #17365f; border-radius: 22px; background: radial-gradient(ellipse 80% 40% at 50% 0%, #fff 0 34%, rgb(255 255 255 / 0) 74%), repeating-conic-gradient(from 3deg at 50% -6%, rgb(255 255 255 / 0.9) 0 4deg, rgb(255 255 255 / 0) 4deg 13deg), radial-gradient(circle at 8% 101%, #fff 0 11%, rgb(255 255 255 / 0) 12%), radial-gradient(circle at 28% 105%, #fff 0 17%, rgb(255 255 255 / 0) 18%), radial-gradient(circle at 52% 102%, #fff 0 13%, rgb(255 255 255 / 0) 14%), radial-gradient(circle at 75% 106%, #fff 0 18%, rgb(255 255 255 / 0) 19%), radial-gradient(circle at 95% 101%, #fff 0 12%, rgb(255 255 255 / 0) 13%), linear-gradient(#8cc6ff, #d6ecff 40%, #fdfeff 72%, #e9f5ff); box-shadow: 0 0 0 2px #fff, 0 0 0 5px #a9d6ff, 0 0 34px 12px #fff, 0 0 96px 40px rgb(140 200 255 / 0.85), var(--lift); animation: ascend 3.4s ease-in-out infinite; }
+.pick.t6:hover, .pick.t6:focus-visible { box-shadow: 0 0 0 2px #fff, 0 0 0 6px #7cc0ff, 0 0 48px 20px #fff, 0 0 130px 56px rgb(140 200 255 / 0.9), var(--lift); }
+.pick.t6::before, .pick.t6::after { content: ''; position: absolute; top: 56px; width: 112px; height: 147px; pointer-events: none; filter: drop-shadow(0 0 9px #fff); }
+.pick.t6::before { left: -94px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%27-128%20-104%20142%20186%27%3E%3Cg%20%3E%3Cg%20fill%3D%27%23fff%27%20stroke%3D%27%237ab8f5%27%20stroke-width%3D%272.5%27%3E%3Cellipse%20cx%3D%27-143.3%27%20cy%3D%27-42%27%20rx%3D%2740%27%20ry%3D%279%27%20transform%3D%27rotate(141.6%20-143.3%20-42)%27%2F%3E%3Cellipse%20cx%3D%27-127.1%27%20cy%3D%27-48.5%27%20rx%3D%2737.2%27%20ry%3D%279%27%20transform%3D%27rotate(136.8%20-127.1%20-48.5)%27%2F%3E%3Cellipse%20cx%3D%27-111.1%27%20cy%3D%27-51.7%27%20rx%3D%2734.4%27%20ry%3D%279%27%20transform%3D%27rotate(132%20-111.1%20-51.7)%27%2F%3E%3Cellipse%20cx%3D%27-95.2%27%20cy%3D%27-51.3%27%20rx%3D%2731.7%27%20ry%3D%279%27%20transform%3D%27rotate(127.2%20-95.2%20-51.3)%27%2F%3E%3Cellipse%20cx%3D%27-79.5%27%20cy%3D%27-47.3%27%20rx%3D%2728.9%27%20ry%3D%279%27%20transform%3D%27rotate(122.5%20-79.5%20-47.3)%27%2F%3E%3Cellipse%20cx%3D%27-64.1%27%20cy%3D%27-39.7%27%20rx%3D%2726.1%27%20ry%3D%279%27%20transform%3D%27rotate(117.7%20-64.1%20-39.7)%27%2F%3E%3Cellipse%20cx%3D%27-49.1%27%20cy%3D%27-29%27%20rx%3D%2723.3%27%20ry%3D%279%27%20transform%3D%27rotate(112.9%20-49.1%20-29)%27%2F%3E%3Cellipse%20cx%3D%27-34.4%27%20cy%3D%27-15.8%27%20rx%3D%2720.6%27%20ry%3D%279%27%20transform%3D%27rotate(108.1%20-34.4%20-15.8)%27%2F%3E%3Cellipse%20cx%3D%27-20.1%27%20cy%3D%27-0.9%27%20rx%3D%2717.8%27%20ry%3D%279%27%20transform%3D%27rotate(103.4%20-20.1%20-0.9)%27%2F%3E%3Cellipse%20cx%3D%27-6.2%27%20cy%3D%2714.8%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(98.6%20-6.2%2014.8)%27%2F%3E%3Cellipse%20cx%3D%27-91.1%27%20cy%3D%27-66.2%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(131.7%20-91.1%20-66.2)%27%2F%3E%3Cellipse%20cx%3D%27-74.7%27%20cy%3D%27-60.6%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(126.8%20-74.7%20-60.6)%27%2F%3E%3Cellipse%20cx%3D%27-58.2%27%20cy%3D%27-48.5%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(121.9%20-58.2%20-48.5)%27%2F%3E%3Cellipse%20cx%3D%27-41.7%27%20cy%3D%27-31%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(117%20-41.7%20-31)%27%2F%3E%3Cellipse%20cx%3D%27-25.1%27%20cy%3D%27-9.3%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(112.1%20-25.1%20-9.3)%27%2F%3E%3Cellipse%20cx%3D%27-8.4%27%20cy%3D%2714.3%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(107.2%20-8.4%2014.3)%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M-4%200L-13%20-13.7L-22%20-27L-31%20-39.4L-40%20-50.5L-49%20-60.1L-58%20-67.7L-67%20-73.3L-76%20-76.5L-85%20-77.5L-94%20-76.1L-103%20-72.5L-112%20-66.9%27%20fill%3D%27none%27%20stroke%3D%27%237ab8f5%27%20stroke-width%3D%2712%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M-4%200L-13%20-13.7L-22%20-27L-31%20-39.4L-40%20-50.5L-49%20-60.1L-58%20-67.7L-67%20-73.3L-76%20-76.5L-85%20-77.5L-94%20-76.1L-103%20-72.5L-112%20-66.9%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%277%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center / contain no-repeat; transform-origin: 90% 56%; animation: flapl 2.2s ease-in-out infinite; }
+.pick.t6::after { right: -94px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%27-14%20-104%20142%20186%27%3E%3Cg%20transform%3D%27scale(-1%201)%27%3E%3Cg%20fill%3D%27%23fff%27%20stroke%3D%27%237ab8f5%27%20stroke-width%3D%272.5%27%3E%3Cellipse%20cx%3D%27-143.3%27%20cy%3D%27-42%27%20rx%3D%2740%27%20ry%3D%279%27%20transform%3D%27rotate(141.6%20-143.3%20-42)%27%2F%3E%3Cellipse%20cx%3D%27-127.1%27%20cy%3D%27-48.5%27%20rx%3D%2737.2%27%20ry%3D%279%27%20transform%3D%27rotate(136.8%20-127.1%20-48.5)%27%2F%3E%3Cellipse%20cx%3D%27-111.1%27%20cy%3D%27-51.7%27%20rx%3D%2734.4%27%20ry%3D%279%27%20transform%3D%27rotate(132%20-111.1%20-51.7)%27%2F%3E%3Cellipse%20cx%3D%27-95.2%27%20cy%3D%27-51.3%27%20rx%3D%2731.7%27%20ry%3D%279%27%20transform%3D%27rotate(127.2%20-95.2%20-51.3)%27%2F%3E%3Cellipse%20cx%3D%27-79.5%27%20cy%3D%27-47.3%27%20rx%3D%2728.9%27%20ry%3D%279%27%20transform%3D%27rotate(122.5%20-79.5%20-47.3)%27%2F%3E%3Cellipse%20cx%3D%27-64.1%27%20cy%3D%27-39.7%27%20rx%3D%2726.1%27%20ry%3D%279%27%20transform%3D%27rotate(117.7%20-64.1%20-39.7)%27%2F%3E%3Cellipse%20cx%3D%27-49.1%27%20cy%3D%27-29%27%20rx%3D%2723.3%27%20ry%3D%279%27%20transform%3D%27rotate(112.9%20-49.1%20-29)%27%2F%3E%3Cellipse%20cx%3D%27-34.4%27%20cy%3D%27-15.8%27%20rx%3D%2720.6%27%20ry%3D%279%27%20transform%3D%27rotate(108.1%20-34.4%20-15.8)%27%2F%3E%3Cellipse%20cx%3D%27-20.1%27%20cy%3D%27-0.9%27%20rx%3D%2717.8%27%20ry%3D%279%27%20transform%3D%27rotate(103.4%20-20.1%20-0.9)%27%2F%3E%3Cellipse%20cx%3D%27-6.2%27%20cy%3D%2714.8%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(98.6%20-6.2%2014.8)%27%2F%3E%3Cellipse%20cx%3D%27-91.1%27%20cy%3D%27-66.2%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(131.7%20-91.1%20-66.2)%27%2F%3E%3Cellipse%20cx%3D%27-74.7%27%20cy%3D%27-60.6%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(126.8%20-74.7%20-60.6)%27%2F%3E%3Cellipse%20cx%3D%27-58.2%27%20cy%3D%27-48.5%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(121.9%20-58.2%20-48.5)%27%2F%3E%3Cellipse%20cx%3D%27-41.7%27%20cy%3D%27-31%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(117%20-41.7%20-31)%27%2F%3E%3Cellipse%20cx%3D%27-25.1%27%20cy%3D%27-9.3%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(112.1%20-25.1%20-9.3)%27%2F%3E%3Cellipse%20cx%3D%27-8.4%27%20cy%3D%2714.3%27%20rx%3D%2715%27%20ry%3D%279%27%20transform%3D%27rotate(107.2%20-8.4%2014.3)%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M-4%200L-13%20-13.7L-22%20-27L-31%20-39.4L-40%20-50.5L-49%20-60.1L-58%20-67.7L-67%20-73.3L-76%20-76.5L-85%20-77.5L-94%20-76.1L-103%20-72.5L-112%20-66.9%27%20fill%3D%27none%27%20stroke%3D%27%237ab8f5%27%20stroke-width%3D%2712%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M-4%200L-13%20-13.7L-22%20-27L-31%20-39.4L-40%20-50.5L-49%20-60.1L-58%20-67.7L-67%20-73.3L-76%20-76.5L-85%20-77.5L-94%20-76.1L-103%20-72.5L-112%20-66.9%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%277%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center / contain no-repeat; transform-origin: 10% 56%; animation: flapr 2.2s ease-in-out infinite; }
+.pick.t6 .name { align-self: stretch; justify-content: center; padding-right: 0; }
+.pick.t6 .tier { right: auto; left: 50%; top: -15px; translate: -50% 0; rotate: 0deg; padding: 4px 16px 5px 20px; border-radius: 999px; letter-spacing: 0.26em; text-transform: uppercase; white-space: nowrap; color: #1f6fc0; background: linear-gradient(#fff, #e6f3ff); box-shadow: 0 0 0 2px #fff, 0 0 18px 7px rgb(255 255 255 / 0.95); }
+.pick.t6 .tier::before { content: ''; position: absolute; left: 50%; top: -27px; width: 100px; height: 15px; translate: -50% 0; border: 4px solid #ffd75e; border-radius: 50%; box-shadow: 0 0 16px 5px rgb(255 226 120 / 0.95), inset 0 0 8px rgb(255 226 120 / 0.95); }
+.pick.t6 .from { color: #50739f; }
+.pick.t6 .from s { text-decoration-color: #5aa9ee; }
+.pick.t6 .to b { color: #0f5aa8; background: rgb(255 255 255 / 0.92); box-shadow: 0 0 16px 6px rgb(255 255 255 / 0.92); }
+.picks:has(.pick.t6) { margin-top: 66px; column-gap: 112px; row-gap: 62px; }
+#veil:has(.pick.t6) { overflow-x: hidden; }
+#veil.dim:has(.pick.t6) { background: repeating-conic-gradient(from 0deg at 50% -22%, rgb(255 255 255 / 0.22) 0 4deg, rgb(255 255 255 / 0) 4deg 12deg), radial-gradient(ellipse 90% 80% at 50% 0%, #ffffff, #b2d8ff 36%, #406aac 72%, #122448); }
+#veil.dim:has(.pick.t6) .deal { color: #10294f; text-shadow: 0 0 10px #fff, 0 0 3px #fff; }
+@keyframes ascend { 50% { translate: 0 -12px; } }
+@keyframes flapl { 50% { rotate: 11deg; } }
+@keyframes flapr { 50% { rotate: -11deg; } }
+@media (max-width: 720px), (max-height: 520px) { .pick.t6::before, .pick.t6::after { width: 54px; height: 71px; top: 30px; } .pick.t6::before { left: -44px; } .pick.t6::after { right: -44px; } .picks.picks:has(.pick.t6) { margin-top: 44px; column-gap: 46px; row-gap: 44px; } }
 @keyframes holo { to { background-position: 0 0, -300% 0; } }
 @keyframes holot { to { background-position: -200% 0; } }
 @keyframes pulse5 { 50% { scale: 1.04; translate: 0 -5px; } }
@@ -277,7 +293,7 @@ button:focus-visible, input:focus-visible { outline: 3px solid #4d86ff; outline-
   .touch.dash { bottom: 112px !important; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pick.t4, .pick.t5, .pick.t5 .tier { animation: none; }
+  .pick.t4, .pick.t5, .pick.t5 .tier, .pick.t6, .pick.t6::before, .pick.t6::after { animation: none; }
   .card, .whisper { animation-name: still; }
   @keyframes still { 0%, 100% { opacity: 0; } 12%, 82% { opacity: 1; } }
 }
@@ -3247,6 +3263,7 @@ const SOUNDS = {
   key: [0.09, -27, s => { hum(s, 0, 780, 235, 0.075, 1, { slide: 0.011 }); hum(s, 0, 1700, 1100, 0.012, 0.3); }, { takes: 4 }],
   slam: [0.46, -16, s => { hum(s, 0, 190, 41, 0.42, 1, { slide: 0.045 }); gust(s, 0, 1500, 140, 0.24, 0.9, { low: true }); hum(s, 0, 640, 190, 0.035, 0.45, { slide: 0.008 }); }, { drive: 1.9, takes: 3, wet: 0.16 }],
   epic: [1.5, -21, s => { [392, 587, 784, 1175].forEach((f, i) => { mallet(s, i * 0.07, f, 1.1, 0.8 - i * 0.1, 'glass'); mallet(s, i * 0.07, f / 2, 0.4, 0.5, 'wood'); }); gust(s, 0, 600, 2400, 0.5, 0.1, { arch: 1.3 }); }, { key: true, wet: 0.4 }],
+  godly: [4.4, -15, s => { [262, 330, 392, 523, 659].forEach((f, i) => hum(s, i * 0.07, f, f, 3.8, 0.3, { up: 0.6, h2: 0.3, wob: [4.4, 3, 0], phase: i })); [1047, 1319, 1568, 2093, 2637, 3136].forEach((f, i) => mallet(s, 0.15 + i * 0.12, f, 2.6 - i * 0.2, 0.45 - i * 0.04, 'glass')); gust(s, 0, 900, 5200, 2.6, 0.12, { arch: 1.2 }); }, { key: true, wet: 0.8 }],
   mythic: [3.4, -15, s => { [65, 98, 131].forEach(f => mallet(s, 0, f, 3, 0.8, 'soft')); [523, 622, 784, 932, 1047, 1245, 1568, 1865, 2093].forEach((f, i) => mallet(s, 0.1 + i * 0.055, f, 2.2 - i * 0.14, 0.7 - i * 0.05, 'glass')); hum(s, 0, 65, 262, 2.6, 0.45, { arch: 0.4 }); gust(s, 0, 200, 6000, 1.6, 0.2, { arch: 1.2 }); }, { key: true, wet: 0.7 }],
   legend: [2.8, -17, s => { [131, 196, 262].forEach(f => mallet(s, 0, f, 2.4, 0.7, 'soft')); [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => { mallet(s, 0.12 + i * 0.075, f, 1.9 - i * 0.12, 0.75 - i * 0.07, 'glass'); mallet(s, 0.12 + i * 0.075, f, 0.3, 0.4, 'wood'); }); hum(s, 0, 131, 131, 2.2, 0.35, { arch: 0.5 }); gust(s, 0, 400, 3200, 0.8, 0.14, { arch: 1.5 }); }, { key: true, wet: 0.55 }],
   ding: [0.5, -33, s => mallet(s, 0, 1319, 0.45, 1, 'glass'), { key: true, wet: 0.25 }],
@@ -4478,7 +4495,7 @@ function hurtFoe(f, dmg, o) {
 }
 
 function wear(f, info) {
-  const at = f.lord || f, cap = (at.wearMax ?? at.max) * (f.boss ? at.def.limit || 0.011 : 0.15) * (at.open > G.t ? 3 : 1) * NERF;
+  const at = f.lord || f, cap = (at.wearMax ?? at.max) * (f.boss ? at.def.limit || 0.011 : 0.15) * (at.open > G.t || info.holy ? 3 : 1) * NERF;
   at.strain = (at.strain || 0) * Math.exp((at.strainAt ?? G.t) / 1.5 - G.t / 1.5) + info.dmg;
   at.strainAt = G.t;
   const over = at.strain / 1.5 / cap;
@@ -4876,11 +4893,12 @@ function dart(o) {
 
 const spit = (f, a, v, o = {}) => dart({ x: f.b.x + Math.cos(a) * (o.out ?? 20), y: f.b.y + Math.sin(a) * (o.out ?? 20), vx: Math.cos(a) * v, vy: Math.sin(a) * v, by: f.def.name, dmg: f.def.shot ?? 9, ...o });
 
-function stepDarts(dt) {
+function stepDarts(all) {
   if (G.freeze > 0) return;
   const p = G.p, b = p.b;
   for (const d of G.darts.slice()) {
     if (d.done) continue;
+    const dt = G.has.gzeno && Math.hypot(d.vx, d.vy) >= 1 ? all * 0.2 : all;
     d.t += dt;
     d.life -= dt;
     if (d.life <= 0) {
@@ -4915,7 +4933,7 @@ function stepDarts(dt) {
 
 function drawDarts(c) {
   for (const d of G.darts) {
-    if (!cam.sees(d.x, d.y, 60)) continue;
+    if (d.done || !cam.sees(d.x, d.y, 60)) continue;
     if (d.draw) {
       c.save();
       c.translate(d.x, d.y);
@@ -21995,7 +22013,7 @@ const TIERS = [
   { id: 'epic', name: 'Epic', color: '#7a32cc', odds: [6, 6] },
   { id: 'legendary', name: 'Legendary', color: '#d6930f', odds: [5, 5] },
   { id: 'mythic', name: 'Mythic', color: '#e0189c', odds: [2, 2] },
-  { id: 'godly', name: 'Godly', color: '#b8860b', odds: [0.5, 0.5] }
+  { id: 'godly', name: 'Godly', color: '#3b8fd9', odds: [0.5, 0.5] }
 ];
 const law = (id, tier, name, from, to, text, apply, o) => { ERRATA[id] = { tier, name, from, to, text, apply, ...o }; };
 
@@ -23682,37 +23700,243 @@ law('mklein', 5, 'Klein Bottle', 'in ≠ out', 'in [= out]', 'You do 50% more da
   });
 }, { max: 1 });
 
-law('geuler', 6, 'Euler\'s Identity', 'e^iπ^', 'e^iπ^ [+ 1 = 0]', 'You deal double damage and fire two extra shots.', m => {
-  m.dmg *= 2;
-  m.count += 2;
-  mythWake();
-}, { max: 1 });
+const HOLY = '#3b8fd9';
+const holyPrey = () => G.foes.filter(f => hittable(f) && !(f.charm > 0));
+const holyHit = (f, dmg, o = {}) => hurtFoe(f, dmg, { src: 'boom', holy: true, raw: true, nocrit: true, quiet: true, ...o });
 
-law('galeph', 6, 'Aleph Null', 'n', '[ℵ₀]', 'You heal 4% of your health every second and take half damage.', m => {
-  m.armor *= 0.5;
-  mythWake();
-  on('step', dt => {
-    const p = G.p;
-    if (!p.dead) p.hp = Math.min(p.max, p.hp + p.max * 0.04 * dt);
+function holyShaft(c, x, bottom, wide, k) {
+  const top = cam.y - cam.h / 2 / cam.z - 60, w = wide * (0.92 + 0.08 * Math.sin(G.t * 23)), span = Math.max(40, bottom - top);
+  const g = c.createLinearGradient(x - w * 1.7, 0, x + w * 1.7, 0);
+  [[0, 'rgba(90,170,255,0)'], [0.2, 'rgba(110,185,255,0.5)'], [0.36, 'rgba(255,232,150,0.85)'], [0.5, 'rgba(255,255,255,1)'], [0.64, 'rgba(255,232,150,0.85)'], [0.8, 'rgba(110,185,255,0.5)'], [1, 'rgba(90,170,255,0)']].forEach(q => g.addColorStop(...q));
+  c.save();
+  c.globalAlpha = k;
+  c.fillStyle = g;
+  c.fillRect(x - w * 1.7, top, w * 3.4, span);
+  c.strokeStyle = 'rgba(70,150,240,0.8)';
+  c.lineWidth = 3;
+  for (const s of [-1, 1]) {
+    c.beginPath();
+    c.moveTo(x + s * w, top);
+    c.lineTo(x + s * w, bottom);
+    c.stroke();
+  }
+  [['#ffd75e', 9, 1.25], ['#ffffff', 4, 1.25], ['#7cc0ff', 4, 1.6]].forEach(([color, line, size], i) => {
+    c.strokeStyle = color;
+    c.lineWidth = line;
+    c.beginPath();
+    c.ellipse(x, bottom, w * size * (1 + 0.06 * Math.sin(G.t * 9 + i)), w * size * 0.3, 0, 0, TAU);
+    c.stroke();
   });
-}, { max: 1 });
+  for (let i = 0; i < 16; i++) {
+    const rise = (G.t * (220 + i * 11) + i * 97) % span;
+    disc(c, x + Math.sin(i * 2.4 + G.t * 2.6) * w * 0.85, bottom - rise, 3 + i % 3 * 1.6, i % 2 ? '#ffffff' : '#ffd75e');
+  }
+  c.restore();
+}
 
-law('gaxiom', 6, 'Axiom of Choice', 'f(x)', 'f(x) [= 0]', 'Every 5 seconds, every enemy is struck for a third of its health.', () => {
-  let wait = 1;
-  mythWake();
+function holyWing(c, side, flap) {
+  c.save();
+  c.scale(side, 1);
+  c.rotate(flap);
+  c.lineWidth = 2.5;
+  c.strokeStyle = '#6fb2f2';
+  c.fillStyle = '#ffffff';
+  const edge = t => [-lerp(4, 112, t), -Math.sin(t * Math.PI * 0.72) * 66 - t * 16];
+  for (let i = 9; i >= 0; i--) {
+    const t = i / 9, [px, py] = edge(t), len = 30 + t * 50, a = Math.PI / 2 + 0.15 + t * 0.75;
+    c.beginPath();
+    c.ellipse(px + Math.cos(a) * len / 2, py + Math.sin(a) * len / 2, len / 2, 9, a, 0, TAU);
+    c.fill();
+    c.stroke();
+  }
+  for (let i = 5; i >= 0; i--) {
+    const t = i / 7, [px, py] = edge(t), a = Math.PI / 2 + 0.3 + t * 0.6;
+    c.beginPath();
+    c.ellipse(px + Math.cos(a) * 14, py + Math.sin(a) * 14, 17, 9, a, 0, TAU);
+    c.fill();
+    c.stroke();
+  }
+  c.beginPath();
+  for (let i = 0; i <= 12; i++) {
+    const [px, py] = edge(i / 12);
+    c[i ? 'lineTo' : 'moveTo'](px, py);
+  }
+  c.lineWidth = 11;
+  c.lineCap = 'round';
+  c.stroke();
+  c.lineWidth = 6;
+  c.strokeStyle = '#ffffff';
+  c.stroke();
+  c.restore();
+}
+
+function holySeraph(c) {
+  const p = G.p, { x, y } = p.b, up = p.dir, flap = Math.sin(G.t * (p.ground ? 2.6 : 9)) * (p.ground ? 0.08 : 0.3);
+  c.save();
+  const g = c.createRadialGradient(x, y, 10, x, y, 125);
+  g.addColorStop(0, 'rgba(255,255,255,0.95)');
+  g.addColorStop(0.55, 'rgba(190,225,255,0.45)');
+  g.addColorStop(1, 'rgba(160,210,255,0)');
+  c.fillStyle = g;
+  c.beginPath();
+  c.arc(x, y, 125, 0, TAU);
+  c.fill();
+  c.translate(x, y);
+  c.scale(1, up);
+  c.save();
+  c.translate(-10, -6);
+  holyWing(c, 1, flap);
+  c.restore();
+  c.save();
+  c.translate(10, -6);
+  holyWing(c, -1, flap);
+  c.restore();
+  const lift = -54 + Math.sin(G.t * 3) * 3;
+  for (const [color, line] of [['rgba(255,215,94,0.35)', 15], ['#f2b705', 6], ['#fff6c8', 2]]) {
+    c.strokeStyle = color;
+    c.lineWidth = line;
+    c.beginPath();
+    c.ellipse(0, lift, 27, 8, 0, 0, TAU);
+    c.stroke();
+  }
+  c.restore();
+}
+
+function holyClock(c) {
+  const { x, y } = G.p.b, turn = G.t * 0.25;
+  c.save();
+  c.lineCap = 'round';
+  for (const [r, color, line] of [[168, 'rgba(124,192,255,0.3)', 16], [168, '#5aa9ee', 3], [146, 'rgba(255,215,94,0.9)', 2]]) {
+    c.strokeStyle = color;
+    c.lineWidth = line;
+    c.beginPath();
+    c.arc(x, y, r, 0, TAU);
+    c.stroke();
+  }
+  c.strokeStyle = '#5aa9ee';
+  for (let i = 0; i < 12; i++) {
+    const a = i * TAU / 12 + turn;
+    c.lineWidth = i % 3 ? 3 : 6;
+    c.beginPath();
+    c.moveTo(x + Math.cos(a) * 150, y + Math.sin(a) * 150);
+    c.lineTo(x + Math.cos(a) * 166, y + Math.sin(a) * 166);
+    c.stroke();
+  }
+  for (const [a, long, line] of [[turn * 3, 140, 3], [turn * 0.4, 100, 5]]) {
+    c.globalAlpha = 0.45;
+    c.lineWidth = line;
+    c.beginPath();
+    c.moveTo(x, y);
+    c.lineTo(x + Math.cos(a) * long, y + Math.sin(a) * long);
+    c.stroke();
+  }
+  c.globalAlpha = 0.9;
+  c.lineWidth = 2;
+  for (const d of G.darts) {
+    if (d.done || !cam.sees(d.x, d.y, 40)) continue;
+    c.beginPath();
+    c.arc(d.x, d.y, d.r + 7, 0, TAU);
+    c.stroke();
+  }
+  c.restore();
+}
+
+function godWake() {
+  after(0.05, () => {
+    const { x, y } = G.p.b;
+    sfx('godly');
+    say(x, y - 132, 'GODLY', HOLY, 78);
+    for (let i = 0; i < 5; i++) after(i * 0.12, () => ringAt(G.p.b.x, G.p.b.y, 190 + i * 170, i % 2 ? '#7cc0ff' : '#ffd75e', 0.8));
+    bit({ kind: 'flash', x, y, life: 1.3, draw: (c, k) => holyShaft(c, G.p.b.x, G.p.b.y + 36, 130 * (1 - k * 0.6), 1 - k * k) });
+    cam.jolt(0.7);
+  });
+}
+
+law('gbook', 6, 'The Book', 'P ⇒ ?', 'P ⇒ [Q.E.D.]', 'Hold left click: a pillar of heaven pours onto your cursor, destroying enemies and their shots.', () => {
+  let tick = 0, glow = 0, sung = -9;
+  const wide = () => 100 * G.mods.blast;
+  godWake();
+  on('sheet', () => { glow = 0; });
   on('step', dt => {
-    if ((wait -= dt) > 0) return;
-    const list = preyIn(0);
-    if (!list.length) return;
-    wait = 5;
-    for (const f of list) {
-      ringAt(f.b.x, f.b.y, 130, '#ffd54a', 0.5);
-      harm(f, f.max * 0.33 + 60);
+    const lit = ctl.fire && !G.p.dead && G.mode === 'play';
+    glow = clamp(glow + (lit ? dt * 8 : -dt * 5), 0, 1);
+    if (!lit) return;
+    if (G.t - sung > 2.6) {
+      sung = G.t;
+      sfx('godly', 1.5, ctl.ax, 0.4);
     }
-    say(G.p.b.x, G.p.b.y - 118, 'Q.E.D.', '#ffd54a', 56);
-    cam.jolt(0.6);
-    sfx('mythic', 1.3);
+    const x = ctl.ax, w = wide();
+    const deep = ctl.ay + w * 0.3;
+    for (const d of G.darts) if (Math.abs(d.x - x) < w && d.y < deep) d.done = true;
+    if ((tick -= dt) > 0) return;
+    tick = 0.1;
+    for (const f of holyPrey()) if (f.b.x1 > x - w && f.b.x0 < x + w && f.b.y0 < deep) holyHit(f, 90 * G.mods.dmg, { x: f.b.x, y: f.b.y, ky: -60 });
+    cam.jolt(0.07);
   });
+  on('draw', c => {
+    if (glow <= 0) return;
+    holyShaft(c, ctl.ax, ctl.ay, wide(), glow);
+  });
+}, { max: 1 });
+
+law('gwings', 6, 'Transcendence', 'y = 0', 'y [→ ∞]', 'You grow wings: hold jump to fly. Whatever you touch is destroyed, and you take 80% less damage.', m => {
+  let tick = 0, shed = 0;
+  m.armor *= 0.2;
+  godWake();
+  on('step', dt => {
+    const p = G.p, b = p.b;
+    if (p.dead || G.sheet.pin) return;
+    if (p.dashT <= 0) {
+      if (ctl.up) {
+        const room = p.dir > 0 ? b.y > 70 : b.y < G.sheet.h - 70;
+        b.vy = room ? lerp(b.vy, -720 * p.dir, 0.25) : 0;
+        p.rising = false;
+      } else if (!ctl.down && b.vy * p.dir > 150) b.vy = 150 * p.dir;
+    }
+    if (!p.ground && (shed -= dt) <= 0) {
+      shed = 0.16;
+      const q = bit({ kind: 'flash', x: b.x + rnd(-70, 70), y: b.y - 20, vx: rnd(-40, 40), vy: rnd(20, 70), g: 60, life: 1.1, draw: (c, k) => {
+        c.globalAlpha = 1 - k;
+        c.fillStyle = '#ffffff';
+        c.strokeStyle = '#6fb2f2';
+        c.lineWidth = 1.5;
+        c.beginPath();
+        c.ellipse(q.x, q.y, 11, 4, Math.sin(k * 9) * 0.9, 0, TAU);
+        c.fill();
+        c.stroke();
+        c.globalAlpha = 1;
+      } });
+    }
+    if ((tick -= dt) > 0) return;
+    tick = 0.12;
+    for (const f of holyPrey()) {
+      if (Math.hypot(clamp(b.x, f.b.x0, f.b.x1) - b.x, clamp(b.y, f.b.y0, f.b.y1) - b.y) > 84) continue;
+      ringAt(f.b.x, f.b.y, 72, '#7cc0ff', 0.3);
+      if (f.boss) holyHit(f, 130 * G.mods.dmg);
+      else holyHit(f, (f.max + f.shield) * 20, { sure: true });
+    }
+  });
+  on('draw', holySeraph);
+}, { max: 1 });
+
+law('gzeno', 6, 'Zeno\'s Halo', 'v', 'v [→ 0]', 'Time all but stops for everyone except you: enemies and their shots crawl, and you fire twice as fast.', m => {
+  m.rate *= 2;
+  godWake();
+  on('step', () => {
+    for (const f of G.foes) {
+      if (!f.halted) {
+        f.halted = true;
+        f.pace *= f.boss ? 0.5 : 0.2;
+      }
+      if (f.boss || f.b.kin) continue;
+      const v = Math.hypot(f.b.vx, f.b.vy);
+      if (v > 220) {
+        f.b.vx *= 220 / v;
+        f.b.vy *= 220 / v;
+      }
+    }
+  });
+  on('draw', holyClock);
 }, { max: 1 });
 
 const $ = sel => document.querySelector(sel);
@@ -23902,7 +24126,7 @@ function showOffer() {
   if (!G.offer.seen && kind === 'errata') {
     G.offer.seen = true;
     const top = Math.max(...list.map(id => ERRATA[id].tier));
-    if (top > 2) sfx(top > 4 ? 'mythic' : top > 3 ? 'legend' : 'epic');
+    if (top > 2) sfx(top > 5 ? 'godly' : top > 4 ? 'mythic' : top > 3 ? 'legend' : 'epic');
   }
   veil.querySelector('.pick').focus({ preventScroll: true });
 }
@@ -23993,7 +24217,7 @@ function showTitle(on) {
 function showErrata() {
   veil.className = 'dim';
   const ids = Object.keys(ERRATA);
-  veil.innerHTML = `<section class="sheet leaf" role="dialog" aria-label="Upgrades"><h2>Upgrades</h2><p>${found.size} of ${ids.length} found.</p><div class="errs">${ids.filter(id => found.has(id)).sort(byTier).map(id => errLine({ ...ERRATA[id], id })).join('')}</div><div class="row"><button class="btn go" data-do="shut">Back</button></div></section>`;
+  veil.innerHTML = `<section class="sheet leaf" role="dialog" aria-label="Upgrades"><h2>Upgrades</h2><p>${ids.filter(id => found.has(id)).length} of ${ids.length} found.</p><div class="errs">${ids.filter(id => found.has(id)).sort(byTier).map(id => errLine({ ...ERRATA[id], id })).join('')}</div><div class="row"><button class="btn go" data-do="shut">Back</button></div></section>`;
   veil.querySelector('.go').focus({ preventScroll: true });
 }
 
